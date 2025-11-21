@@ -1,0 +1,7665 @@
+SQ bearish qty=1
+SQ bearish qty=1 strategy=long_put exit={'type': 'long_option', 'tp_pct': 0.4, 'sl_pct': 0.25, 'max_hours': 6}
+2025-11-08 02:17:01 SQ bearish qty=1 strategy=long_put exit={'type': 'long_option', 'tp_pct': 0.4, 'sl_pct': 0.25, 'max_hours': 6}
+2025-11-08 03:00:41 SQ bearish qty=1 strategy=long_put exit={'type': 'long_option', 'tp_pct': 0.4, 'sl_pct': 0.25, 'max_hours': 6}
+2025-11-08 03:02:49 SQ bearish qty=1 strategy=long_put exit={'type': 'long_option', 'tp_pct': 0.4, 'sl_pct': 0.25, 'max_hours': 6}
+2025-11-08 03:23:54 SQ bearish event_type=earnings_miss score=3 qty=3 strategy=long_put exit={'type': 'long_option', 'tp_pct': 0.4, 'sl_pct': 0.25, 'max_hours': 6}
+2025-11-08 03:26:54 SQ bearish event_type=earnings_miss score=3 qty=3 strategy=long_put exit={'type': 'long_option', 'tp_pct': 0.4, 'sl_pct': 0.25, 'max_hours': 6}
+2025-11-08 03:41:39 SQ bearish event_type=earnings_miss score=3 qty=3 strategy=long_put exit={'type': 'long_option', 'tp_pct': 0.4, 'sl_pct': 0.25, 'max_hours': 6}
+2025-11-08 03:42:09 SQ bearish event_type=earnings_miss score=3 qty=3 strategy=long_put exit={'type': 'long_option', 'tp_pct': 0.4, 'sl_pct': 0.25, 'max_hours': 6}
+2025-11-08 03:42:39 SQ bearish event_type=earnings_miss score=3 qty=3 strategy=long_put exit={'type': 'long_option', 'tp_pct': 0.4, 'sl_pct': 0.25, 'max_hours': 6}
+2025-11-08 03:42:43 SQ bearish event_type=earnings_miss score=3 qty=3 strategy=long_put exit={'type': 'long_option', 'tp_pct': 0.4, 'sl_pct': 0.25, 'max_hours': 6}
+2025-11-08 03:43:09 SQ bearish event_type=earnings_miss score=3 qty=3 strategy=long_put exit={'type': 'long_option', 'tp_pct': 0.4, 'sl_pct': 0.25, 'max_hours': 6}
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 300.0
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 3/5
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: n/a
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: SQ
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: SQ250121P00065000
+Size: 3 contract(s)
+Bot Confidence: 66.7%  (raw score 4)
+Trigger: earnings_miss (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 350.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMGN
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMGN250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: BA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: BA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMD
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMD250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: exec_departure (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: GS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: GS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: COKE
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: COKE250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CMCSA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CMCSA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CRM
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CRM250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: MSFT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: MSFT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: WMT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: WMT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CHH
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CHH250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: DIS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: DIS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMGN
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMGN250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: BA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: BA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMD
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMD250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: exec_departure (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: GS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: GS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: COKE
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: COKE250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CMCSA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CMCSA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CRM
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CRM250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: MSFT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: MSFT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: WMT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: WMT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CHH
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CHH250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: DIS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: DIS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMGN
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMGN250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: BA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: BA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMD
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMD250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: exec_departure (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: GS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: GS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: COKE
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: COKE250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CMCSA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CMCSA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CRM
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CRM250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: MSFT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: MSFT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: WMT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: WMT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CHH
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CHH250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: DIS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: DIS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMGN
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMGN250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: BA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: BA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMD
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMD250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: exec_departure (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: GS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: GS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: COKE
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: COKE250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CMCSA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CMCSA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CRM
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CRM250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: MSFT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: MSFT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: WMT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: WMT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CHH
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CHH250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: DIS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: DIS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMGN
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMGN250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: BA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: BA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMD
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMD250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: exec_departure (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: GS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: GS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: COKE
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: COKE250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CMCSA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CMCSA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CRM
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CRM250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: MSFT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: MSFT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: WMT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: WMT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CHH
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CHH250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: DIS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: DIS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMGN
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMGN250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: BA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: BA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMD
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMD250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: exec_departure (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: GS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: GS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: COKE
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: COKE250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CMCSA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CMCSA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CRM
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CRM250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: MSFT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: MSFT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: WMT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: WMT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CHH
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CHH250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: DIS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: DIS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMGN
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMGN250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: BA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: BA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMD
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMD250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: exec_departure (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: GS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: GS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: COKE
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: COKE250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CMCSA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CMCSA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CRM
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CRM250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: MSFT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: MSFT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: WMT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: WMT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CHH
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CHH250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: DIS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: DIS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMGN
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMGN250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: BA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: BA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMD
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMD250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: exec_departure (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: GS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: GS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: COKE
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: COKE250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CMCSA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CMCSA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CRM
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CRM250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: MSFT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: MSFT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: WMT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: WMT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CHH
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CHH250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: DIS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: DIS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMGN
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMGN250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: BA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: BA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMD
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMD250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: exec_departure (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: GS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: GS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: COKE
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: COKE250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CMCSA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CMCSA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CRM
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CRM250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: MSFT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: MSFT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: WMT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: WMT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CHH
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CHH250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: DIS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: DIS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMGN
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMGN250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: BA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: BA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMD
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMD250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: exec_departure (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: GS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: GS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: COKE
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: COKE250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CMCSA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CMCSA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CRM
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CRM250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: MSFT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: MSFT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: WMT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: WMT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CHH
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CHH250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: DIS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: DIS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMGN
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMGN250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: BA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: BA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMD
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMD250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: exec_departure (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: GS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: GS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: COKE
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: COKE250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CMCSA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CMCSA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CRM
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CRM250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: MSFT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: MSFT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: WMT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: WMT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CHH
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CHH250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: DIS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: DIS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMGN
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMGN250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: BA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: BA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMD
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMD250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: exec_departure (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: GS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: GS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: COKE
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: COKE250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CMCSA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CMCSA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CRM
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CRM250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: MSFT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: MSFT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: WMT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: WMT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CHH
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CHH250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: DIS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: DIS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMGN
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMGN250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: BA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: BA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMD
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMD250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: exec_departure (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: GS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: GS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: COKE
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: COKE250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CMCSA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CMCSA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CRM
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CRM250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: MSFT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: MSFT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: WMT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: WMT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CHH
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CHH250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: DIS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: DIS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMGN
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMGN250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: BA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: BA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMD
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMD250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: exec_departure (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: GS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: GS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: COKE
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: COKE250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CMCSA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CMCSA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CRM
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CRM250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: MSFT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: MSFT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: WMT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: WMT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CHH
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CHH250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: DIS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: DIS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMGN
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMGN250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: BA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: BA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMD
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMD250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: exec_departure (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: GS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: GS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: COKE
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: COKE250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CMCSA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CMCSA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CRM
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CRM250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: MSFT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: MSFT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: WMT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: WMT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CHH
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CHH250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: DIS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: DIS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMGN
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMGN250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: BA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: BA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMD
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMD250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: exec_departure (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: GS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: GS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: COKE
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: COKE250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CMCSA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CMCSA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CRM
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CRM250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: MSFT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: MSFT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: WMT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: WMT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CHH
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CHH250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: DIS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: DIS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMGN
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMGN250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: BA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: BA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMD
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMD250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: exec_departure (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: GS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: GS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: COKE
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: COKE250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CMCSA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CMCSA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CRM
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CRM250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: MSFT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: MSFT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: WMT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: WMT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CHH
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CHH250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: DIS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: DIS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMGN
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMGN250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: BA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: BA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AMD
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AMD250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: exec_departure (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: GS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: GS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: COKE
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: COKE250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CMCSA
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CMCSA250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CRM
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CRM250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: MSFT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: MSFT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: AAPL
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: AAPL250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: WMT
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: WMT250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: CHH
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: CHH250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: DIS
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: DIS250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+⚡ Trade Idea
+Symbol: INTC
+Call/Put: Put
+Strike: 65.0
+Expiration: 2025-11-22
+Option: INTC250121P00065000
+Size: 1 contract(s)
+Bot Confidence: 16.7%  (raw score 1)
+Trigger: news (benzinga)
+Exit: TP 40% / SL 25% / Max 6h
+Risk $: 150.00
+Liquidity: OK
+
+2025-11-13 [ENTER] NVDA NVDAC00000065
+2025-11-13 [ENTER] AAPL AAPLC00000050
+2025-11-13 [ENTER] TSLA TSLAP00000050
+2025-11-13 [ENTER] GME GMEC00000120
+2025-11-13 [ENTER] AMC AMCC00000065
+2025-11-13 [ENTER] MSFT MSFTC00000050
+2025-11-13 [ENTER] AAPL AAPLC00000050
+2025-11-13 [ENTER] AMC AMCP00000065
+2025-11-13 [ENTER] GME GMEC00000065
+2025-11-13 [ENTER] MSFT MSFTC00000065
+2025-11-13 [ENTER] NVDA NVDAP00000120
+2025-11-13 [ENTER] TSLA TSLAP00000120
+2025-11-13 [ENTER] AMC AMCP00000065
+2025-11-13 [ENTER] AAPL AAPLC00000065
+2025-11-13 [ENTER] TSLA TSLAP00000100
+2025-11-13 [ENTER] NVDA NVDAP00000050
+2025-11-13 [ENTER] MSFT MSFTC00000120
+2025-11-13 [ENTER] GME GMEC00000120
+2025-11-13 [ENTER] AMC AMCC00000120
+2025-11-13 [ENTER] AAPL AAPLC00000050
+2025-11-13 [ENTER] MSFT MSFTP00000100
+2025-11-13 [ENTER] GME GMEC00000050
+2025-11-13 [ENTER] TSLA TSLAP00000120
+2025-11-13 [ENTER] AMC AMCC00000100
+2025-11-13 [ENTER] NVDA NVDAC00000120
+2025-11-13 [ENTER] MSFT MSFTC00000100
+2025-11-13 [ENTER] TSLA TSLAP00000065
+2025-11-13 [ENTER] MSFT MSFTC00000120
+2025-11-13 [ENTER] GME GMEC00000050
+2025-11-13 [ENTER] NVDA NVDAP00000050
+2025-11-13 [ENTER] GME GMEC00000120
+2025-11-13 [ENTER] AAPL AAPLC00000065
+2025-11-13 [ENTER] NVDA NVDAC00000050
+2025-11-13 [ENTER] AMC AMCP00000050
+2025-11-13 [ENTER] AMC AMCC00000120

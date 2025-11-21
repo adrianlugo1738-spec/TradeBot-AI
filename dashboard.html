@@ -1,0 +1,113 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="refresh" content="10">
+  <title>Ultimate Options Bot Dashboard</title>
+  <style>
+    body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:24px;background:#05070b;color:#e6edf3}
+    h1,h2{margin:0 0 12px 0}
+    .card{background:#0f1318;border:1px solid #1f2630;border-radius:10px;padding:16px;margin:12px 0;box-shadow:0 10px 30px rgba(0,0,0,0.35)}
+    table{width:100%;border-collapse:collapse}
+    th,td{padding:8px 6px;border-bottom:1px solid #1f2630;font-size:13px}
+    th{text-align:left;color:#8fb3ff;font-size:12px;letter-spacing:0.03em;text-transform:uppercase}
+    .kpi{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    .kpi .box{flex:1;min-width:180px;background:#0f1318;border:1px solid #1f2630;border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:4px}
+    .small{color:#9aa7b2;font-size:12px}
+    .footer{margin-top:16px;color:#9aa7b2;font-size:11px}
+    .badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;background:#111827;color:#9aa7b2;border:1px solid #1f2937}
+    .pill{padding:2px 10px;border-radius:999px;font-size:11px}
+    .pill-live{background:#16a34a33;color:#4ade80;border:1px solid #16a34a;}
+    .pill-sim{background:#0369a133;color:#7dd3fc;border:1px solid #0369a1;}
+    .pnl-pos td:nth-child(4), .pnl-pos td:nth-child(5){color:#22c55e;font-weight:600}
+    .pnl-neg td:nth-child(4), .pnl-neg td:nth-child(5){color:#f97373;font-weight:600}
+    .header-row{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:8px}
+    .header-right{text-align:right}
+    .btn-refresh{background:#111827;border:1px solid #1f2937;color:#e5e7eb;border-radius:999px;padding:6px 12px;font-size:12px;cursor:pointer}
+    .btn-refresh:hover{background:#1f2937}
+  </style>
+</head>
+<body>
+  <div class="header-row">
+    <div>
+      <h1>Ultimate PRO×EMPIRE Bot</h1>
+      <div class="small">Updated 2025-11-15 22:05:51 UTC</div>
+    </div>
+    <div class="header-right">
+      <span class="pill pill-live">
+        LIVE/PAPER ROUTE
+      </span>
+      <span class="badge" style="margin-left:8px;">Route: tradier-paper</span>
+      <button class="btn-refresh" onclick="location.reload()">Refresh</button>
+    </div>
+  </div>
+
+  <div class="kpi">
+    <div class="box"><div class="small">Equity</div><div style="font-size:22px">$99,951.52</div></div>
+    <div class="box"><div class="small">Cash</div><div style="font-size:22px">$99,951.52</div></div>
+    <div class="box"><div class="small">Win Rate</div><div style="font-size:22px">46.62%</div></div>
+    <div class="box"><div class="small">Expectancy / Trade</div><div style="font-size:22px">$19.98</div></div>
+    <div class="box"><div class="small">Drawdown</div><div style="font-size:22px">0.05%</div></div>
+  </div>
+
+  <div class="kpi">
+    <div class="box"><div class="small">Total Trades</div><div style="font-size:18px">133</div></div>
+    <div class="box"><div class="small">Open Positions</div><div style="font-size:18px">0</div></div>
+    <div class="box"><div class="small">Recent Closed Shown</div><div style="font-size:18px">25</div></div>
+    <div class="box"><div class="small">Biggest Win</div><div style="font-size:18px">$550.00</div></div>
+    <div class="box"><div class="small">Biggest Loss</div><div style="font-size:18px">$-310.00</div></div>
+  </div>
+
+  <div class="card">
+    <div class="header-row">
+      <h2>Open Positions</h2>
+      <div class="small">Actively managed by exit plans</div>
+    </div>
+    <table>
+      <thead><tr><th>Ticker</th><th>Option</th><th>Qty</th><th>Entry</th><th>Opened</th><th>Type</th><th>Exit Plan</th></tr></thead>
+      <tbody><tr><td colspan='7' class='small'>None</td></tr></tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <div class="header-row">
+      <h2>Active Brackets</h2>
+      <div class="small">Broker-native OCO brackets (if enabled)</div>
+    </div>
+    <table>
+      <thead><tr><th>Ticker</th><th>Option</th><th>Target OID</th><th>Stop OID</th><th>Status</th><th>Created</th></tr></thead>
+      <tbody><tr><td colspan='6' class='small'>None</td></tr></tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <div class="header-row">
+      <h2>Recent Closed Trades</h2>
+      <div class="small">Last 25 closes (green = gain, red = loss)</div>
+    </div>
+    <table>
+      <thead><tr><th>Ticker</th><th>Option</th><th>Exit Reason</th><th>PNL ($)</th><th>PNL (%)</th><th>Exited</th></tr></thead>
+      <tbody><tr class='pnl-pos'><td>BTC-USD</td><td>BTC-USD</td><td>TP</td><td>0.82</td><td>1.65%</td><td>2025-11-14T09:35:53.146193+00:00</td></tr><tr class='pnl-neg'><td>ETH-USD</td><td>ETH-USD</td><td>SL</td><td>-0.62</td><td>-1.23%</td><td>2025-11-14T09:35:06.694450+00:00</td></tr><tr class='pnl-neg'><td>ETH-USD</td><td>ETH-USD</td><td>SL</td><td>-0.89</td><td>-1.77%</td><td>2025-11-14T09:34:23.026834+00:00</td></tr><tr class='pnl-neg'><td>BTC-USD</td><td>BTC-USD</td><td>SL</td><td>-0.71</td><td>-1.41%</td><td>2025-11-14T09:32:56.551678+00:00</td></tr><tr class='pnl-pos'><td>ETH-USD</td><td>ETH-USD</td><td>TP</td><td>0.96</td><td>1.91%</td><td>2025-11-14T09:31:12.583151+00:00</td></tr><tr class='pnl-pos'><td>BTC-USD</td><td>BTC-USD</td><td>TP</td><td>2.10</td><td>4.20%</td><td>2025-11-14T09:30:42.141217+00:00</td></tr><tr class='pnl-neg'><td>ETH-USD</td><td>ETH-USD</td><td>SL</td><td>-1.07</td><td>-2.14%</td><td>2025-11-14T09:29:56.379230+00:00</td></tr><tr class='pnl-neg'><td>ETH-USD</td><td>ETH-USD</td><td>SL</td><td>-1.30</td><td>-2.60%</td><td>2025-11-14T09:29:36.558129+00:00</td></tr><tr class='pnl-pos'><td>BTC-USD</td><td>BTC-USD</td><td>TP</td><td>1.25</td><td>2.49%</td><td>2025-11-14T09:28:41.908317+00:00</td></tr><tr class='pnl-pos'><td>ETH-USD</td><td>ETH-USD</td><td>TP</td><td>0.86</td><td>1.72%</td><td>2025-11-14T09:28:20.358292+00:00</td></tr><tr class='pnl-neg'><td>BTC-USD</td><td>BTC-USD</td><td>SL</td><td>-0.97</td><td>-1.94%</td><td>2025-11-14T09:27:55.462165+00:00</td></tr><tr class='pnl-neg'><td>BTC-USD</td><td>BTC-USD</td><td>SL</td><td>-1.85</td><td>-3.70%</td><td>2025-11-14T09:27:54.135828+00:00</td></tr><tr class='pnl-neg'><td>ETH-USD</td><td>ETH-USD</td><td>SL</td><td>-0.64</td><td>-1.28%</td><td>2025-11-14T09:27:06.773635+00:00</td></tr><tr class='pnl-neg'><td>ETH-USD</td><td>ETH-USD</td><td>SL</td><td>-0.63</td><td>-1.25%</td><td>2025-11-14T09:26:21.390365+00:00</td></tr><tr class='pnl-neg'><td>BTC-USD</td><td>BTC-USD</td><td>SL</td><td>-1.50</td><td>-2.99%</td><td>2025-11-14T09:26:19.999778+00:00</td></tr><tr class='pnl-neg'><td>BTC-USD</td><td>BTC-USD</td><td>SL</td><td>-2.14</td><td>-4.29%</td><td>2025-11-14T09:26:18.595383+00:00</td></tr><tr class='pnl-pos'><td>ETH-USD</td><td>ETH-USD</td><td>TP</td><td>0.83</td><td>1.65%</td><td>2025-11-14T09:24:58.592311+00:00</td></tr><tr class='pnl-pos'><td>ETH-USD</td><td>ETH-USD</td><td>TP</td><td>3.42</td><td>6.84%</td><td>2025-11-14T09:24:13.210760+00:00</td></tr><tr class='pnl-pos'><td>BTC-USD</td><td>BTC-USD</td><td>TP</td><td>0.97</td><td>1.94%</td><td>2025-11-14T09:23:38.679515+00:00</td></tr><tr class='pnl-neg'><td>BTC-USD</td><td>BTC-USD</td><td>SL</td><td>-0.54</td><td>-1.07%</td><td>2025-11-14T09:22:57.776064+00:00</td></tr><tr class='pnl-pos'><td>ETH-USD</td><td>ETH-USD</td><td>TP</td><td>1.30</td><td>2.60%</td><td>2025-11-14T09:22:55.764228+00:00</td></tr><tr class='pnl-neg'><td>BTC-USD</td><td>BTC-USD</td><td>SL</td><td>-0.58</td><td>-1.15%</td><td>2025-11-14T09:22:12.815869+00:00</td></tr><tr class='pnl-pos'><td>ETH-USD</td><td>ETH-USD</td><td>TP</td><td>1.44</td><td>2.89%</td><td>2025-11-14T09:21:42.257096+00:00</td></tr><tr class='pnl-pos'><td>BTC-USD</td><td>BTC-USD</td><td>TP</td><td>0.83</td><td>1.65%</td><td>2025-11-14T09:20:51.721283+00:00</td></tr><tr class='pnl-neg'><td>BTC-USD</td><td>BTC-USD</td><td>SL</td><td>-2.84</td><td>-5.69%</td><td>2025-11-14T09:18:39.830880+00:00</td></tr></tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <div class="header-row">
+      <h2>News / Events</h2>
+      <div class="small">Latest headlines driving the tape</div>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th>Source / Ticker</th>
+          <th>Headline</th>
+        </tr>
+      </thead>
+      <tbody><tr><td colspan='3' class='small'>No recent events</td></tr></tbody>
+    </table>
+  </div>
+
+  <div class="footer small">For education only — not financial advice. Options involve significant risk.</div>
+</body>
+</html>

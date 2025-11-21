@@ -1,0 +1,17 @@
+{
+  "watch": [
+    "BTC-USD",
+    "ETH-USD",
+    "AERGO-USD",
+    "FORT-USD",
+    "FARTCOIN-USD",
+    "LINEA-USD",
+    "ZORA-USD",
+    "NOICE-USD",
+    "MATH-USD",
+    "TRAC-USD",
+    "MANTLE-USD",
+    "ARKM-USD"
+  ],
+  "ts": "2025-11-15T22:20:21.908052+00:00"
+}

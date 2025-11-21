@@ -1,0 +1,2172 @@
+[
+  {
+    "order_id": "ORD-26acd116ce",
+    "ts": "2025-11-13T08:04:39.673402+00:00",
+    "ticker": "NVDA",
+    "option": "NVDAC00000065",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.07,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 21.35,
+      "confidence": 79.51,
+      "sizing": {
+        "kelly_f": 0.25,
+        "risk_budget": 1000.0,
+        "risk_per_contract": 26.0
+      }
+    }
+  },
+  {
+    "order_id": "ORD-7274bc3153",
+    "ts": "2025-11-13T08:04:51.496738+00:00",
+    "ticker": "AAPL",
+    "option": "AAPLC00000050",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 0.99,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 20.12,
+      "confidence": 80.21,
+      "sizing": {
+        "kelly_f": 0.25,
+        "risk_budget": 1000.0,
+        "risk_per_contract": 23.75
+      }
+    }
+  },
+  {
+    "order_id": "ORD-93f980031f",
+    "ts": "2025-11-13T08:05:13.440878+00:00",
+    "ticker": "TSLA",
+    "option": "TSLAP00000050",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.09,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 22.45,
+      "confidence": 80.21,
+      "sizing": {
+        "kelly_f": 0.25,
+        "risk_budget": 1000.0,
+        "risk_per_contract": 26.5
+      }
+    }
+  },
+  {
+    "order_id": "ORD-a504beb458",
+    "ts": "2025-11-13T08:05:56.204426+00:00",
+    "ticker": "GME",
+    "option": "GMEC00000120",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 0.89,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 16.22,
+      "confidence": 77.95,
+      "sizing": {
+        "kelly_f": 0.25,
+        "risk_budget": 1000.0,
+        "risk_per_contract": 21.25
+      }
+    }
+  },
+  {
+    "order_id": "ORD-65490f7e9e",
+    "ts": "2025-11-13T08:06:28.656182+00:00",
+    "ticker": "AMC",
+    "option": "AMCC00000065",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.16,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 24.14,
+      "confidence": 80.21,
+      "sizing": {
+        "kelly_f": 0.25,
+        "risk_budget": 1000.0,
+        "risk_per_contract": 28.5
+      }
+    }
+  },
+  {
+    "order_id": "ORD-d8cff4391f",
+    "ts": "2025-11-13T08:08:05.809767+00:00",
+    "ticker": "MSFT",
+    "option": "MSFTC00000050",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 0.89,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 17.86,
+      "confidence": 79.51,
+      "sizing": {
+        "kelly_f": 0.25,
+        "risk_budget": 1000.0,
+        "risk_per_contract": 21.75
+      }
+    }
+  },
+  {
+    "order_id": "ORD-baa2d71f6c",
+    "ts": "2025-11-13T08:12:23.910144+00:00",
+    "ticker": "AAPL",
+    "option": "AAPLC00000050",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.23,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 27.11,
+      "confidence": 81.95,
+      "sizing": {
+        "kelly_f": 0.25,
+        "risk_budget": 1000.0,
+        "risk_per_contract": 29.75
+      }
+    }
+  },
+  {
+    "order_id": "ORD-8ba5bbd4bb",
+    "ts": "2025-11-13T08:12:33.984946+00:00",
+    "ticker": "AMC",
+    "option": "AMCP00000065",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 0.86,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 16.03,
+      "confidence": 77.95,
+      "sizing": {
+        "kelly_f": 0.25,
+        "risk_budget": 1000.0,
+        "risk_per_contract": 21.0
+      }
+    }
+  },
+  {
+    "order_id": "ORD-40e034bb7f",
+    "ts": "2025-11-13T08:12:35.592703+00:00",
+    "ticker": "GME",
+    "option": "GMEC00000065",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.18,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 24.14,
+      "confidence": 80.21,
+      "sizing": {
+        "kelly_f": 0.25,
+        "risk_budget": 1000.0,
+        "risk_per_contract": 28.5
+      }
+    }
+  },
+  {
+    "order_id": "ORD-039fb0af29",
+    "ts": "2025-11-13T08:12:45.749973+00:00",
+    "ticker": "MSFT",
+    "option": "MSFTC00000065",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.15,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 19.29,
+      "confidence": 75.79,
+      "sizing": {
+        "kelly_f": 0.25,
+        "risk_budget": 1000.0,
+        "risk_per_contract": 28.25
+      }
+    }
+  },
+  {
+    "order_id": "ORD-ef09ddb304",
+    "ts": "2025-11-13T08:12:56.016183+00:00",
+    "ticker": "NVDA",
+    "option": "NVDAP00000120",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.02,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 18.1,
+      "confidence": 64.9,
+      "sizing": {
+        "kelly_f": 0.25,
+        "risk_budget": 1000.0,
+        "risk_per_contract": 25.0
+      }
+    }
+  },
+  {
+    "order_id": "ORD-0637b4d5ee",
+    "ts": "2025-11-13T08:13:16.812229+00:00",
+    "ticker": "TSLA",
+    "option": "TSLAP00000120",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.21,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 25.85,
+      "confidence": 80.81,
+      "sizing": {
+        "kelly_f": 0.25,
+        "risk_budget": 1000.0,
+        "risk_per_contract": 29.75
+      }
+    }
+  },
+  {
+    "order_id": "ORD-8360886706",
+    "ts": "2025-11-13T08:25:41.026054+00:00",
+    "ticker": "AMC",
+    "option": "AMCP00000065",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.02,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 17.43,
+      "confidence": 76.56,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 24.5
+      }
+    }
+  },
+  {
+    "order_id": "ORD-44406b1d8f",
+    "ts": "2025-11-13T08:26:03.485457+00:00",
+    "ticker": "AAPL",
+    "option": "AAPLC00000065",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.08,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 21.76,
+      "confidence": 79.51,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 26.5
+      }
+    }
+  },
+  {
+    "order_id": "ORD-437b03dd17",
+    "ts": "2025-11-13T08:26:04.990212+00:00",
+    "ticker": "TSLA",
+    "option": "TSLAP00000100",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.22,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 20.14,
+      "confidence": 75.79,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 29.5
+      }
+    }
+  },
+  {
+    "order_id": "ORD-931a507f18",
+    "ts": "2025-11-13T08:26:14.917132+00:00",
+    "ticker": "NVDA",
+    "option": "NVDAP00000050",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.1,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 18.78,
+      "confidence": 64.14,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 27.0
+      }
+    }
+  },
+  {
+    "order_id": "ORD-0650eca8cd",
+    "ts": "2025-11-13T08:27:51.937954+00:00",
+    "ticker": "MSFT",
+    "option": "MSFTC00000120",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.14,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 25.49,
+      "confidence": 82.59,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 27.25
+      }
+    }
+  },
+  {
+    "order_id": "ORD-49d60c328f",
+    "ts": "2025-11-13T08:31:16.456339+00:00",
+    "ticker": "GME",
+    "option": "GMEC00000120",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 0.88,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 22.31,
+      "confidence": 85.67,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 21.25
+      }
+    }
+  },
+  {
+    "order_id": "ORD-812cae46c4",
+    "ts": "2025-11-13T08:37:20.902619+00:00",
+    "ticker": "AMC",
+    "option": "AMCC00000120",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.18,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 24.35,
+      "confidence": 80.21,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 28.75
+      }
+    }
+  },
+  {
+    "order_id": "ORD-ecdf0406c8",
+    "ts": "2025-11-13T08:40:00.221330+00:00",
+    "ticker": "AAPL",
+    "option": "AAPLC00000050",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.0,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 21.68,
+      "confidence": 81.48,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 24.25
+      }
+    }
+  },
+  {
+    "order_id": "ORD-f75c48ffad",
+    "ts": "2025-11-13T08:41:05.056509+00:00",
+    "ticker": "MSFT",
+    "option": "MSFTP00000100",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.25,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 25.62,
+      "confidence": 80.21,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 30.25
+      }
+    }
+  },
+  {
+    "order_id": "ORD-8f843be7cb",
+    "ts": "2025-11-13T08:41:57.223290+00:00",
+    "ticker": "GME",
+    "option": "GMEC00000050",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.23,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 25.2,
+      "confidence": 80.21,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 29.75
+      }
+    }
+  },
+  {
+    "order_id": "ORD-19fe3461aa",
+    "ts": "2025-11-13T08:44:36.546136+00:00",
+    "ticker": "TSLA",
+    "option": "TSLAP00000120",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 0.95,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 19.27,
+      "confidence": 80.21,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 22.75
+      }
+    }
+  },
+  {
+    "order_id": "ORD-05719d6782",
+    "ts": "2025-11-13T08:47:25.242555+00:00",
+    "ticker": "AMC",
+    "option": "AMCC00000100",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.21,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 25.2,
+      "confidence": 80.21,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 29.75
+      }
+    }
+  },
+  {
+    "order_id": "ORD-8b46f5b7e9",
+    "ts": "2025-11-13T08:48:19.560431+00:00",
+    "ticker": "NVDA",
+    "option": "NVDAC00000120",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.02,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 23.15,
+      "confidence": 82.59,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 24.75
+      }
+    }
+  },
+  {
+    "order_id": "ORD-a14a71e701",
+    "ts": "2025-11-13T08:54:23.986946+00:00",
+    "ticker": "MSFT",
+    "option": "MSFTC00000100",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.15,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 23.93,
+      "confidence": 80.21,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 28.25
+      }
+    }
+  },
+  {
+    "order_id": "ORD-d9a7b3f1a4",
+    "ts": "2025-11-13T08:55:51.113765+00:00",
+    "ticker": "TSLA",
+    "option": "TSLAP00000065",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.19,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 24.14,
+      "confidence": 80.21,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 28.5
+      }
+    }
+  },
+  {
+    "order_id": "ORD-1913672000",
+    "ts": "2025-11-13T09:03:02.903328+00:00",
+    "ticker": "MSFT",
+    "option": "MSFTC00000120",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.04,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 21.6,
+      "confidence": 80.21,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 25.5
+      }
+    }
+  },
+  {
+    "order_id": "ORD-9885354851",
+    "ts": "2025-11-13T09:03:16.164470+00:00",
+    "ticker": "GME",
+    "option": "GMEC00000050",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.12,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 24.59,
+      "confidence": 81.48,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 27.5
+      }
+    }
+  },
+  {
+    "order_id": "ORD-b844060add",
+    "ts": "2025-11-13T09:04:08.628010+00:00",
+    "ticker": "NVDA",
+    "option": "NVDAP00000050",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.18,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 26.15,
+      "confidence": 81.48,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 29.25
+      }
+    }
+  },
+  {
+    "order_id": "ORD-895027869b",
+    "ts": "2025-11-13T09:04:42.043486+00:00",
+    "ticker": "GME",
+    "option": "GMEC00000120",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.17,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 24.35,
+      "confidence": 80.21,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 28.75
+      }
+    }
+  },
+  {
+    "order_id": "ORD-d004242ede",
+    "ts": "2025-11-13T09:05:26.017530+00:00",
+    "ticker": "AAPL",
+    "option": "AAPLC00000065",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.0,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 20.33,
+      "confidence": 80.21,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 24.0
+      }
+    }
+  },
+  {
+    "order_id": "ORD-7a1d88cd2c",
+    "ts": "2025-11-13T09:08:06.662024+00:00",
+    "ticker": "NVDA",
+    "option": "NVDAC00000050",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.26,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 25.62,
+      "confidence": 80.21,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 30.25
+      }
+    }
+  },
+  {
+    "order_id": "ORD-75ee7e60f5",
+    "ts": "2025-11-13T09:09:21.083785+00:00",
+    "ticker": "AMC",
+    "option": "AMCP00000050",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.09,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 25.34,
+      "confidence": 82.67,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 27.0
+      }
+    }
+  },
+  {
+    "order_id": "ORD-c0a8dfa0bf",
+    "ts": "2025-11-13T09:09:23.823240+00:00",
+    "ticker": "AMC",
+    "option": "AMCC00000120",
+    "side": "BUY",
+    "qty": 10,
+    "limit": 1.24,
+    "status": "FILLED",
+    "meta": {
+      "sleeve": "event_long",
+      "ev": 28.06,
+      "confidence": 82.59,
+      "sizing": {
+        "kelly_f": 0.005,
+        "risk_budget": 500.0,
+        "risk_per_contract": 30.0
+      }
+    }
+  },
+  {
+    "order_id": "ORD-d5baf04a4f",
+    "ts": "2025-11-14T06:19:51.994558+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 99.22,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.50393066
+    }
+  },
+  {
+    "order_id": "ORD-6bdcdcf218",
+    "ts": "2025-11-14T06:20:12.284361+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 96.83,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.51636889
+    }
+  },
+  {
+    "order_id": "ORD-beaff777c6",
+    "ts": "2025-11-14T06:21:14.113331+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 101.84,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.49096622
+    }
+  },
+  {
+    "order_id": "ORD-9c6963b80c",
+    "ts": "2025-11-14T06:21:34.025468+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 96.83,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.51636889
+    }
+  },
+  {
+    "order_id": "ORD-cd50d1290e",
+    "ts": "2025-11-14T06:21:53.791336+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 106.8,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.46816479
+    }
+  },
+  {
+    "order_id": "ORD-e20ca33b4f",
+    "ts": "2025-11-14T06:23:21.401544+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 98.94,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.50535678
+    }
+  },
+  {
+    "order_id": "ORD-30d3532a2e",
+    "ts": "2025-11-14T06:23:23.461675+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 104.92,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.47655356
+    }
+  },
+  {
+    "order_id": "ORD-3264c5c421",
+    "ts": "2025-11-14T06:24:07.662307+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 93.4,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.53533191
+    }
+  },
+  {
+    "order_id": "ORD-ad6165955c",
+    "ts": "2025-11-14T06:24:31.786963+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 91.47,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.54662731
+    }
+  },
+  {
+    "order_id": "ORD-e6797169ea",
+    "ts": "2025-11-14T06:24:34.549227+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 108.49,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.46087197
+    }
+  },
+  {
+    "order_id": "ORD-7e3a36e644",
+    "ts": "2025-11-14T06:24:59.218514+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 90.78,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.55078211
+    }
+  },
+  {
+    "order_id": "ORD-a3a0955a4f",
+    "ts": "2025-11-14T06:25:19.202245+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 113.09,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.44212574
+    }
+  },
+  {
+    "order_id": "ORD-936a771d65",
+    "ts": "2025-11-14T06:25:41.857222+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 89.57,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.55822262
+    }
+  },
+  {
+    "order_id": "ORD-d3158e1640",
+    "ts": "2025-11-14T06:25:45.434363+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 110.37,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.45302165
+    }
+  },
+  {
+    "order_id": "ORD-0ce82317ed",
+    "ts": "2025-11-14T06:26:10.697148+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 86.2,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.5800464
+    }
+  },
+  {
+    "order_id": "ORD-96bbfee196",
+    "ts": "2025-11-14T06:26:14.067948+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 108.5,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.46082949
+    }
+  },
+  {
+    "order_id": "ORD-2091b26ca6",
+    "ts": "2025-11-14T06:27:17.823243+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 84.65,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.59066745
+    }
+  },
+  {
+    "order_id": "ORD-a9f7cfb55d",
+    "ts": "2025-11-14T06:27:20.323013+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 100.69,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.49657364
+    }
+  },
+  {
+    "order_id": "ORD-e2542bbd31",
+    "ts": "2025-11-14T06:27:48.259793+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 81.11,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.6164468
+    }
+  },
+  {
+    "order_id": "ORD-71314699c0",
+    "ts": "2025-11-14T06:28:26.499289+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 104.27,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.47952431
+    }
+  },
+  {
+    "order_id": "ORD-7eb1e101e9",
+    "ts": "2025-11-14T06:28:46.002884+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 85.49,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.58486373
+    }
+  },
+  {
+    "order_id": "ORD-12caf480b4",
+    "ts": "2025-11-14T06:28:48.534637+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 102.19,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.48928467
+    }
+  },
+  {
+    "order_id": "ORD-547c48fa59",
+    "ts": "2025-11-14T06:29:48.565659+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 100.45,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.49776008
+    }
+  },
+  {
+    "order_id": "ORD-8d190007cd",
+    "ts": "2025-11-14T06:31:09.895788+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 105.49,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.47397858
+    }
+  },
+  {
+    "order_id": "ORD-bcc90dd72c",
+    "ts": "2025-11-14T06:31:32.252505+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 97.73,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.51161363
+    }
+  },
+  {
+    "order_id": "ORD-61b0ee0e56",
+    "ts": "2025-11-14T06:31:54.771911+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 104.65,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.47778309
+    }
+  },
+  {
+    "order_id": "ORD-1d797c4a0c",
+    "ts": "2025-11-14T06:33:29.414271+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 98.7,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.50658561
+    }
+  },
+  {
+    "order_id": "ORD-85f3473bdf",
+    "ts": "2025-11-14T06:34:31.208679+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 101.35,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.49333991
+    }
+  },
+  {
+    "order_id": "ORD-ea983aebf6",
+    "ts": "2025-11-14T06:34:57.037483+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 97.34,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.51366345
+    }
+  },
+  {
+    "order_id": "ORD-82daa49b97",
+    "ts": "2025-11-14T06:35:25.699694+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 90.18,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.55444666
+    }
+  },
+  {
+    "order_id": "ORD-50a0ead49e",
+    "ts": "2025-11-14T06:36:27.686469+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 109.52,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.45653762
+    }
+  },
+  {
+    "order_id": "ORD-3168f57cf6",
+    "ts": "2025-11-14T06:37:15.357427+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 97.52,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.51271534
+    }
+  },
+  {
+    "order_id": "ORD-2250a4b8d3",
+    "ts": "2025-11-14T06:37:43.450746+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 96.27,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.5193726
+    }
+  },
+  {
+    "order_id": "ORD-413d73762b",
+    "ts": "2025-11-14T06:38:45.356431+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 122.92,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.40676863
+    }
+  },
+  {
+    "order_id": "ORD-e3d6792dce",
+    "ts": "2025-11-14T06:38:51.055469+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 98.16,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.50937245
+    }
+  },
+  {
+    "order_id": "ORD-a1e4de0164",
+    "ts": "2025-11-14T06:39:28.957942+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 118.87,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.42062758
+    }
+  },
+  {
+    "order_id": "ORD-63ab11cb5e",
+    "ts": "2025-11-14T06:39:35.483296+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 92.03,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.5433011
+    }
+  },
+  {
+    "order_id": "ORD-19bbcbb041",
+    "ts": "2025-11-14T06:40:48.663477+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 88.74,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.56344377
+    }
+  },
+  {
+    "order_id": "ORD-9fea55211d",
+    "ts": "2025-11-14T06:41:32.876159+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 120.22,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.41590418
+    }
+  },
+  {
+    "order_id": "ORD-bb337ec9f9",
+    "ts": "2025-11-14T06:41:38.494967+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 84.1,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.59453032
+    }
+  },
+  {
+    "order_id": "ORD-bc5e48ae0b",
+    "ts": "2025-11-14T06:43:39.192323+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 125.37,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.39881949
+    }
+  },
+  {
+    "order_id": "ORD-54ecc3236a",
+    "ts": "2025-11-14T06:44:14.138200+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 86.91,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.57530779
+    }
+  },
+  {
+    "order_id": "ORD-3aa314209b",
+    "ts": "2025-11-14T06:44:43.606747+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 84.58,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.5911563
+    }
+  },
+  {
+    "order_id": "ORD-7d8fa6c724",
+    "ts": "2025-11-14T06:45:07.231567+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 122.15,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.40933279
+    }
+  },
+  {
+    "order_id": "ORD-08e00151a5",
+    "ts": "2025-11-14T06:45:33.971072+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 83.7,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.59737157
+    }
+  },
+  {
+    "order_id": "ORD-a329a208a8",
+    "ts": "2025-11-14T06:46:38.080413+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 79.68,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.62751004
+    }
+  },
+  {
+    "order_id": "ORD-c34820bd3e",
+    "ts": "2025-11-14T06:47:03.832301+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 76.98,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.64951936
+    }
+  },
+  {
+    "order_id": "ORD-36d88ad22b",
+    "ts": "2025-11-14T06:47:51.659031+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 125.89,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.39717213
+    }
+  },
+  {
+    "order_id": "ORD-048e1b3b3d",
+    "ts": "2025-11-14T06:48:17.332919+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 82.25,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.60790274
+    }
+  },
+  {
+    "order_id": "ORD-c15eb4e8d1",
+    "ts": "2025-11-14T06:49:04.433951+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 80.93,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.61781787
+    }
+  },
+  {
+    "order_id": "ORD-4c94b0b222",
+    "ts": "2025-11-14T06:53:17.419039+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 82.83,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.60364602
+    }
+  },
+  {
+    "order_id": "ORD-7cfe33f596",
+    "ts": "2025-11-14T06:53:41.732730+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 137.13,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.36461752
+    }
+  },
+  {
+    "order_id": "ORD-53354f1217",
+    "ts": "2025-11-14T06:54:08.628493+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 131.22,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.38103948
+    }
+  },
+  {
+    "order_id": "ORD-3885c94ae5",
+    "ts": "2025-11-14T06:54:36.811970+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 126.3,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.39588282
+    }
+  },
+  {
+    "order_id": "ORD-86a00efb06",
+    "ts": "2025-11-14T06:55:06.811127+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 90.87,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.5502366
+    }
+  },
+  {
+    "order_id": "ORD-55da184d7e",
+    "ts": "2025-11-14T06:55:44.288455+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 85.75,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.58309038
+    }
+  },
+  {
+    "order_id": "ORD-17748ff1d8",
+    "ts": "2025-11-14T06:56:18.070870+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 121.24,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.41240515
+    }
+  },
+  {
+    "order_id": "ORD-c6650870b0",
+    "ts": "2025-11-14T06:56:52.033508+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 120.19,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.41600799
+    }
+  },
+  {
+    "order_id": "ORD-95fc82eb18",
+    "ts": "2025-11-14T06:59:30.189212+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 88.0,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.56818182
+    }
+  },
+  {
+    "order_id": "ORD-ad751eef8c",
+    "ts": "2025-11-14T07:00:01.265993+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 120.69,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.41428453
+    }
+  },
+  {
+    "order_id": "ORD-fdd8bbfa0e",
+    "ts": "2025-11-14T07:00:35.856173+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 88.11,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.56747248
+    }
+  },
+  {
+    "order_id": "ORD-790180614b",
+    "ts": "2025-11-14T07:02:38.778415+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 87.47,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.57162456
+    }
+  },
+  {
+    "order_id": "ORD-5918d267d2",
+    "ts": "2025-11-14T07:05:17.534208+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 122.64,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.40769733
+    }
+  },
+  {
+    "order_id": "ORD-85fa14f8fb",
+    "ts": "2025-11-14T07:05:46.640262+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 120.6,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.4145937
+    }
+  },
+  {
+    "order_id": "ORD-11f9e93a6d",
+    "ts": "2025-11-14T07:06:18.404972+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 115.74,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.43200276
+    }
+  },
+  {
+    "order_id": "ORD-f92e1c393e",
+    "ts": "2025-11-14T07:06:51.372722+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 111.99,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.44646843
+    }
+  },
+  {
+    "order_id": "ORD-6a30d3921a",
+    "ts": "2025-11-14T07:06:58.002186+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 93.51,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.53470217
+    }
+  },
+  {
+    "order_id": "ORD-a8c3f9cd64",
+    "ts": "2025-11-14T07:08:03.028803+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 111.47,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.44855118
+    }
+  },
+  {
+    "order_id": "ORD-901b58b51c",
+    "ts": "2025-11-14T07:08:34.981314+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 93.79,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.53310587
+    }
+  },
+  {
+    "order_id": "ORD-5ca08bdc55",
+    "ts": "2025-11-14T07:09:04.605528+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 114.35,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.43725404
+    }
+  },
+  {
+    "order_id": "ORD-3199ddb3ae",
+    "ts": "2025-11-14T07:09:39.609818+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 114.46,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.43683383
+    }
+  },
+  {
+    "order_id": "ORD-7a44ec81e1",
+    "ts": "2025-11-14T07:10:33.155166+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 108.7,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.4599816
+    }
+  },
+  {
+    "order_id": "ORD-4d69381e25",
+    "ts": "2025-11-14T07:11:04.581473+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 107.65,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.46446818
+    }
+  },
+  {
+    "order_id": "ORD-539933be7b",
+    "ts": "2025-11-14T07:11:09.714860+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 94.69,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.52803886
+    }
+  },
+  {
+    "order_id": "ORD-734770efab",
+    "ts": "2025-11-14T07:12:03.895978+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 102.75,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.486618
+    }
+  },
+  {
+    "order_id": "ORD-3f6b87434b",
+    "ts": "2025-11-14T07:12:39.755257+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 102.46,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.48799532
+    }
+  },
+  {
+    "order_id": "ORD-6003a678c0",
+    "ts": "2025-11-14T09:15:40.904127+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 99.22,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.50393066
+    }
+  },
+  {
+    "order_id": "ORD-4290e50672",
+    "ts": "2025-11-14T09:16:13.688354+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 96.83,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.51636889
+    }
+  },
+  {
+    "order_id": "ORD-95f5016869",
+    "ts": "2025-11-14T09:17:50.467142+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 101.84,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.49096622
+    }
+  },
+  {
+    "order_id": "ORD-e40d2385c4",
+    "ts": "2025-11-14T09:18:28.414404+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 96.83,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.51636889
+    }
+  },
+  {
+    "order_id": "ORD-c705cba4ec",
+    "ts": "2025-11-14T09:19:08.012239+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 106.8,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.46816479
+    }
+  },
+  {
+    "order_id": "ORD-20c8627c8e",
+    "ts": "2025-11-14T09:21:25.495192+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 98.94,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.50535678
+    }
+  },
+  {
+    "order_id": "ORD-87a6b08dd8",
+    "ts": "2025-11-14T09:21:34.730015+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 104.92,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.47655356
+    }
+  },
+  {
+    "order_id": "ORD-8f0330c5e4",
+    "ts": "2025-11-14T09:22:47.324928+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 93.4,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.53533191
+    }
+  },
+  {
+    "order_id": "ORD-19b784d01f",
+    "ts": "2025-11-14T09:23:24.383454+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 91.47,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.54662731
+    }
+  },
+  {
+    "order_id": "ORD-be89496e5d",
+    "ts": "2025-11-14T09:23:32.716236+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 108.49,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.46087197
+    }
+  },
+  {
+    "order_id": "ORD-f4947f5e53",
+    "ts": "2025-11-14T09:24:04.948756+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 90.78,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.55078211
+    }
+  },
+  {
+    "order_id": "ORD-97c7de09b0",
+    "ts": "2025-11-14T09:24:43.337006+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 113.09,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.44212574
+    }
+  },
+  {
+    "order_id": "ORD-997476b88f",
+    "ts": "2025-11-14T09:26:08.877355+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 89.57,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.55822262
+    }
+  },
+  {
+    "order_id": "ORD-5dbf1ea6ac",
+    "ts": "2025-11-14T09:26:13.157836+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 110.37,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.45302165
+    }
+  },
+  {
+    "order_id": "ORD-3de185c8a4",
+    "ts": "2025-11-14T09:26:37.638391+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 86.2,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.5800464
+    }
+  },
+  {
+    "order_id": "ORD-124bf9f937",
+    "ts": "2025-11-14T09:26:42.208758+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 108.5,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.46082949
+    }
+  },
+  {
+    "order_id": "ORD-6d8fb85480",
+    "ts": "2025-11-14T09:27:44.216885+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 84.65,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.59066745
+    }
+  },
+  {
+    "order_id": "ORD-8dca2e3ffc",
+    "ts": "2025-11-14T09:27:48.481953+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 100.69,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.49657364
+    }
+  },
+  {
+    "order_id": "ORD-daf50c1ae8",
+    "ts": "2025-11-14T09:28:14.125257+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 81.11,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.6164468
+    }
+  },
+  {
+    "order_id": "ORD-fbdeb3f23a",
+    "ts": "2025-11-14T09:29:03.027467+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 104.27,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.47952431
+    }
+  },
+  {
+    "order_id": "ORD-be64025bfc",
+    "ts": "2025-11-14T09:29:26.560081+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 85.49,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.58486373
+    }
+  },
+  {
+    "order_id": "ORD-83a14fca29",
+    "ts": "2025-11-14T09:29:31.159720+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 102.19,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.48928467
+    }
+  },
+  {
+    "order_id": "ORD-1f4ee9b045",
+    "ts": "2025-11-14T09:30:37.028465+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 100.45,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.49776008
+    }
+  },
+  {
+    "order_id": "ORD-eb75b879c5",
+    "ts": "2025-11-14T09:32:22.533111+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 105.49,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.47397858
+    }
+  },
+  {
+    "order_id": "ORD-0f8ff851a8",
+    "ts": "2025-11-14T09:32:49.717450+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 97.73,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.51161363
+    }
+  },
+  {
+    "order_id": "ORD-6e769064ef",
+    "ts": "2025-11-14T09:33:19.036207+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 104.65,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.47778309
+    }
+  },
+  {
+    "order_id": "ORD-a8d47a388c",
+    "ts": "2025-11-14T09:34:49.798585+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 99.6,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.50200803
+    }
+  },
+  {
+    "order_id": "ORD-d5330f19ff",
+    "ts": "2025-11-14T09:34:56.488184+00:00",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 102.24,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.48904538
+    }
+  },
+  {
+    "order_id": "ORD-dba2e8bd5a",
+    "ts": "2025-11-14T09:36:20.831075+00:00",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "side": "BUY",
+    "qty": 1,
+    "limit": 99.1,
+    "status": "NEW",
+    "meta": {
+      "sleeve": "crypto",
+      "qty_asset": 0.50454087
+    }
+  }
+]

@@ -1,0 +1,3417 @@
+[
+  {
+    "pos_id": "POS-7ff4e116c1",
+    "type": "long_option",
+    "ticker": "AAPL",
+    "option": "AAPLC00000050",
+    "qty": 10,
+    "entry_price": 0.95,
+    "opened_at": "2025-11-13T08:04:51.516430+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 80.21237574349477,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 3,
+      "recency_seconds": 0.082136,
+      "market_crowding": 0
+    },
+    "exit_price": 1.33,
+    "exit_at": "2025-11-13T08:07:05.404742+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 380.0,
+    "pnl_pct": 40.0
+  },
+  {
+    "pos_id": "POS-6849b17261",
+    "type": "long_option",
+    "ticker": "NVDA",
+    "option": "NVDAC00000065",
+    "qty": 10,
+    "entry_price": 1.04,
+    "opened_at": "2025-11-13T08:04:39.692528+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 79.51256430179481,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 3,
+      "recency_seconds": 0.070513,
+      "market_crowding": 0
+    },
+    "exit_price": 0.77,
+    "exit_at": "2025-11-13T08:07:43.093711+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -270.0,
+    "pnl_pct": -25.96
+  },
+  {
+    "pos_id": "POS-e2d1706e45",
+    "type": "long_option",
+    "ticker": "TSLA",
+    "option": "TSLAP00000050",
+    "qty": 10,
+    "entry_price": 1.06,
+    "opened_at": "2025-11-13T08:05:13.459817+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 80.21237574349477,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 1,
+      "recency_seconds": 0.075979,
+      "market_crowding": 0
+    },
+    "exit_price": 1.5,
+    "exit_at": "2025-11-13T08:08:48.027571+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 440.0,
+    "pnl_pct": 41.51
+  },
+  {
+    "pos_id": "POS-670013e20b",
+    "type": "long_option",
+    "ticker": "AMC",
+    "option": "AMCC00000065",
+    "qty": 10,
+    "entry_price": 1.14,
+    "opened_at": "2025-11-13T08:06:28.681361+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 80.21237574349477,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 1,
+      "recency_seconds": 0.12518,
+      "market_crowding": 0
+    },
+    "exit_price": 0.85,
+    "exit_at": "2025-11-13T08:09:18.732634+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -290.0,
+    "pnl_pct": -25.44
+  },
+  {
+    "pos_id": "POS-7dd2eed6dd",
+    "type": "long_option",
+    "ticker": "TSLA",
+    "option": "TSLAP00000120",
+    "qty": 10,
+    "entry_price": 1.19,
+    "opened_at": "2025-11-13T08:13:16.829052+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 80.80557798130043,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 3,
+      "recency_seconds": 0.07674,
+      "market_crowding": 0
+    },
+    "exit_price": 1.68,
+    "exit_at": "2025-11-13T08:15:46.807890+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 490.0,
+    "pnl_pct": 41.18
+  },
+  {
+    "pos_id": "POS-846dd4a2f6",
+    "type": "long_option",
+    "ticker": "AMC",
+    "option": "AMCP00000065",
+    "qty": 10,
+    "entry_price": 0.98,
+    "opened_at": "2025-11-13T08:25:41.046345+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 76.55664039882355,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 3,
+      "recency_seconds": 0.064714,
+      "market_crowding": 0
+    },
+    "exit_price": 0.72,
+    "exit_at": "2025-11-13T08:26:08.945473+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -260.0,
+    "pnl_pct": -26.53
+  },
+  {
+    "pos_id": "POS-3c6584f439",
+    "type": "long_option",
+    "ticker": "MSFT",
+    "option": "MSFTC00000065",
+    "qty": 10,
+    "entry_price": 1.13,
+    "opened_at": "2025-11-13T08:12:45.771837+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 75.78987714454269,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 1,
+      "recency_seconds": 0.15526,
+      "market_crowding": 0
+    },
+    "exit_price": 0.84,
+    "exit_at": "2025-11-13T08:27:49.381795+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -290.0,
+    "pnl_pct": -25.66
+  },
+  {
+    "pos_id": "POS-796222cb41",
+    "type": "long_option",
+    "ticker": "NVDA",
+    "option": "NVDAP00000050",
+    "qty": 10,
+    "entry_price": 1.08,
+    "opened_at": "2025-11-13T08:26:14.939232+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 3,
+    "confidence": 64.13676432856374,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 1,
+      "recency_seconds": 0.09572,
+      "market_crowding": 0
+    },
+    "exit_price": 0.81,
+    "exit_at": "2025-11-13T08:28:52.705617+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -270.0,
+    "pnl_pct": -25.0
+  },
+  {
+    "pos_id": "POS-57558be9ec",
+    "type": "long_option",
+    "ticker": "GME",
+    "option": "GMEC00000065",
+    "qty": 10,
+    "entry_price": 1.14,
+    "opened_at": "2025-11-13T08:12:35.638084+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 80.21237574349477,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 3,
+      "recency_seconds": 1.735107,
+      "market_crowding": 0
+    },
+    "exit_price": 1.63,
+    "exit_at": "2025-11-13T08:29:15.294051+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 490.0,
+    "pnl_pct": 42.98
+  },
+  {
+    "pos_id": "POS-8942626ff0",
+    "type": "long_option",
+    "ticker": "NVDA",
+    "option": "NVDAP00000120",
+    "qty": 10,
+    "entry_price": 1.0,
+    "opened_at": "2025-11-13T08:12:56.037639+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 3,
+    "confidence": 64.8980840788442,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 1,
+      "recency_seconds": 0.135635,
+      "market_crowding": 0
+    },
+    "exit_price": 0.74,
+    "exit_at": "2025-11-13T08:31:04.523747+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -260.0,
+    "pnl_pct": -26.0
+  },
+  {
+    "pos_id": "POS-02792db59d",
+    "type": "long_option",
+    "ticker": "AAPL",
+    "option": "AAPLC00000050",
+    "qty": 10,
+    "entry_price": 1.19,
+    "opened_at": "2025-11-13T08:12:23.927664+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 81.94507009232095,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 3,
+      "recency_seconds": 0.072738,
+      "market_crowding": 0
+    },
+    "exit_price": 0.88,
+    "exit_at": "2025-11-13T08:31:39.299133+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -310.0,
+    "pnl_pct": -26.05
+  },
+  {
+    "pos_id": "POS-086d5db27d",
+    "type": "long_option",
+    "ticker": "MSFT",
+    "option": "MSFTC00000050",
+    "qty": 10,
+    "entry_price": 0.87,
+    "opened_at": "2025-11-13T08:08:05.827615+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 79.51256430179481,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 3,
+      "recency_seconds": 0.07728,
+      "market_crowding": 0
+    },
+    "exit_price": 1.22,
+    "exit_at": "2025-11-13T08:32:18.568485+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 350.0,
+    "pnl_pct": 40.23
+  },
+  {
+    "pos_id": "POS-843b0b4cca",
+    "type": "long_option",
+    "ticker": "AAPL",
+    "option": "AAPLC00000065",
+    "qty": 10,
+    "entry_price": 1.06,
+    "opened_at": "2025-11-13T08:26:03.503489+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 79.51256430179481,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 3,
+      "recency_seconds": 0.083599,
+      "market_crowding": 0
+    },
+    "exit_price": 0.79,
+    "exit_at": "2025-11-13T08:34:20.410952+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -270.0,
+    "pnl_pct": -25.47
+  },
+  {
+    "pos_id": "POS-de6a7afd2f",
+    "type": "long_option",
+    "ticker": "MSFT",
+    "option": "MSFTC00000120",
+    "qty": 10,
+    "entry_price": 1.09,
+    "opened_at": "2025-11-13T08:27:51.956946+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 82.59100678709322,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 1,
+      "recency_seconds": 0.103967,
+      "market_crowding": 0
+    },
+    "exit_price": 0.8,
+    "exit_at": "2025-11-13T08:34:58.255574+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -290.0,
+    "pnl_pct": -26.61
+  },
+  {
+    "pos_id": "POS-63d3acc5a4",
+    "type": "long_option",
+    "ticker": "GME",
+    "option": "GMEC00000120",
+    "qty": 10,
+    "entry_price": 0.85,
+    "opened_at": "2025-11-13T08:05:56.222673+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 77.9531406731163,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 3,
+      "recency_seconds": 0.092531,
+      "market_crowding": 0
+    },
+    "exit_price": 1.24,
+    "exit_at": "2025-11-13T08:35:50.774899+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 390.0,
+    "pnl_pct": 45.88
+  },
+  {
+    "pos_id": "POS-21d7838d7a",
+    "type": "long_option",
+    "ticker": "GME",
+    "option": "GMEC00000120",
+    "qty": 10,
+    "entry_price": 0.85,
+    "opened_at": "2025-11-13T08:31:16.476144+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 85.66756642544097,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 1,
+      "recency_seconds": 0.079479,
+      "market_crowding": 0
+    },
+    "exit_price": 1.24,
+    "exit_at": "2025-11-13T08:35:52.083087+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 390.0,
+    "pnl_pct": 45.88
+  },
+  {
+    "pos_id": "POS-43f19664d8",
+    "type": "long_option",
+    "ticker": "AMC",
+    "option": "AMCC00000120",
+    "qty": 10,
+    "entry_price": 1.15,
+    "opened_at": "2025-11-13T08:37:20.922114+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 80.21237574349477,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 3,
+      "recency_seconds": 0.093891,
+      "market_crowding": 0
+    },
+    "exit_price": 1.63,
+    "exit_at": "2025-11-13T08:43:21.064880+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 480.0,
+    "pnl_pct": 41.74
+  },
+  {
+    "pos_id": "POS-09288ebd7d",
+    "type": "long_option",
+    "ticker": "AMC",
+    "option": "AMCP00000065",
+    "qty": 10,
+    "entry_price": 0.84,
+    "opened_at": "2025-11-13T08:12:34.005837+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 77.9531406731163,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 3,
+      "recency_seconds": 0.102821,
+      "market_crowding": 0
+    },
+    "exit_price": 0.62,
+    "exit_at": "2025-11-13T08:43:58.592283+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -220.0,
+    "pnl_pct": -26.19
+  },
+  {
+    "pos_id": "POS-a0095f9e65",
+    "type": "long_option",
+    "ticker": "GME",
+    "option": "GMEC00000050",
+    "qty": 10,
+    "entry_price": 1.19,
+    "opened_at": "2025-11-13T08:41:57.241425+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 80.21237574349477,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 3,
+      "recency_seconds": 0.068249,
+      "market_crowding": 0
+    },
+    "exit_price": 1.72,
+    "exit_at": "2025-11-13T08:46:49.112811+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 530.0,
+    "pnl_pct": 44.54
+  },
+  {
+    "pos_id": "POS-38bfc7da11",
+    "type": "long_option",
+    "ticker": "AAPL",
+    "option": "AAPLC00000050",
+    "qty": 10,
+    "entry_price": 0.97,
+    "opened_at": "2025-11-13T08:40:00.240774+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 81.47774503075026,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 3,
+      "recency_seconds": 0.056271,
+      "market_crowding": 0
+    },
+    "exit_price": 0.7,
+    "exit_at": "2025-11-13T08:47:32.943986+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -270.0,
+    "pnl_pct": -27.84
+  },
+  {
+    "pos_id": "POS-b038bcc6d6",
+    "type": "long_option",
+    "ticker": "TSLA",
+    "option": "TSLAP00000100",
+    "qty": 10,
+    "entry_price": 1.18,
+    "opened_at": "2025-11-13T08:26:05.186595+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 75.78987714454269,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 1,
+      "recency_seconds": 1.766771,
+      "market_crowding": 0
+    },
+    "exit_price": 1.71,
+    "exit_at": "2025-11-13T08:49:09.197763+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 530.0,
+    "pnl_pct": 44.92
+  },
+  {
+    "pos_id": "POS-6a24744ac4",
+    "type": "long_option",
+    "ticker": "NVDA",
+    "option": "NVDAC00000120",
+    "qty": 10,
+    "entry_price": 0.99,
+    "opened_at": "2025-11-13T08:48:19.577395+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 82.59100678709322,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 3,
+      "recency_seconds": 0.065434,
+      "market_crowding": 0
+    },
+    "exit_price": 0.74,
+    "exit_at": "2025-11-13T08:50:52.868773+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -250.0,
+    "pnl_pct": -25.25
+  },
+  {
+    "pos_id": "POS-9a3b1d129a",
+    "type": "long_option",
+    "ticker": "TSLA",
+    "option": "TSLAP00000120",
+    "qty": 10,
+    "entry_price": 0.91,
+    "opened_at": "2025-11-13T08:44:36.566499+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 80.21237574349477,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 3,
+      "recency_seconds": 0.086075,
+      "market_crowding": 0
+    },
+    "exit_price": 1.29,
+    "exit_at": "2025-11-13T08:53:27.310318+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 380.0,
+    "pnl_pct": 41.76
+  },
+  {
+    "pos_id": "POS-af5b18ba5b",
+    "type": "long_option",
+    "ticker": "MSFT",
+    "option": "MSFTP00000100",
+    "qty": 10,
+    "entry_price": 1.21,
+    "opened_at": "2025-11-13T08:41:05.075372+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 80.21237574349477,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 1,
+      "recency_seconds": 0.09769,
+      "market_crowding": 0
+    },
+    "exit_price": 1.76,
+    "exit_at": "2025-11-13T08:55:06.013687+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 550.0,
+    "pnl_pct": 45.45
+  },
+  {
+    "pos_id": "POS-d7ed312b6b",
+    "type": "long_option",
+    "ticker": "AMC",
+    "option": "AMCC00000100",
+    "qty": 10,
+    "entry_price": 1.19,
+    "opened_at": "2025-11-13T08:47:25.267180+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 80.21237574349477,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 1,
+      "recency_seconds": 0.105207,
+      "market_crowding": 0
+    },
+    "exit_price": 1.69,
+    "exit_at": "2025-11-13T09:03:49.623938+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 500.0,
+    "pnl_pct": 42.02
+  },
+  {
+    "pos_id": "POS-259b8f7926",
+    "type": "long_option",
+    "ticker": "GME",
+    "option": "GMEC00000050",
+    "qty": 10,
+    "entry_price": 1.1,
+    "opened_at": "2025-11-13T09:03:16.184443+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 81.47774503075026,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 1,
+      "recency_seconds": 0.107763,
+      "market_crowding": 0
+    },
+    "exit_price": 0.81,
+    "exit_at": "2025-11-13T09:05:51.627323+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -290.0,
+    "pnl_pct": -26.36
+  },
+  {
+    "pos_id": "POS-9a185fc6da",
+    "type": "long_option",
+    "ticker": "MSFT",
+    "option": "MSFTC00000120",
+    "qty": 10,
+    "entry_price": 1.02,
+    "opened_at": "2025-11-13T09:03:02.920951+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 80.21237574349477,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 3,
+      "recency_seconds": 0.056859,
+      "market_crowding": 0
+    },
+    "exit_price": 0.76,
+    "exit_at": "2025-11-13T09:06:01.549798+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -260.0,
+    "pnl_pct": -25.49
+  },
+  {
+    "pos_id": "POS-881fbcf0f2",
+    "type": "long_option",
+    "ticker": "MSFT",
+    "option": "MSFTC00000100",
+    "qty": 10,
+    "entry_price": 1.13,
+    "opened_at": "2025-11-13T08:54:24.005057+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 80.21237574349477,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 3,
+      "recency_seconds": 0.077691,
+      "market_crowding": 0
+    },
+    "exit_price": 0.82,
+    "exit_at": "2025-11-13T09:07:35.504005+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -310.0,
+    "pnl_pct": -27.43
+  },
+  {
+    "pos_id": "POS-284eb79984",
+    "type": "long_option",
+    "ticker": "AAPL",
+    "option": "AAPLC00000065",
+    "qty": 10,
+    "entry_price": 0.96,
+    "opened_at": "2025-11-13T09:05:26.051030+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 80.21237574349477,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 3,
+      "recency_seconds": 0.185011,
+      "market_crowding": 0
+    },
+    "exit_price": 1.35,
+    "exit_at": "2025-11-13T09:08:18.456771+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 390.0,
+    "pnl_pct": 40.63
+  },
+  {
+    "pos_id": "POS-038ce3771c",
+    "type": "long_option",
+    "ticker": "TSLA",
+    "option": "TSLAP00000065",
+    "qty": 10,
+    "entry_price": 1.14,
+    "opened_at": "2025-11-13T08:55:51.133194+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.4,
+      "sl_pct": 0.25,
+      "max_hours": 6
+    },
+    "score": 5,
+    "confidence": 80.21237574349477,
+    "metadata": {
+      "source_tier": 2,
+      "surprise_strength": 3,
+      "recency_seconds": 0.066469,
+      "market_crowding": 0
+    },
+    "exit_price": 1.62,
+    "exit_at": "2025-11-13T09:09:33.468077+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 480.0,
+    "pnl_pct": 42.11
+  },
+  {
+    "pos_id": "POS-492379a9f4",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.51636889,
+    "entry_price": 96.83,
+    "opened_at": "2025-11-14T06:20:12.284361+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 98.9,
+    "exit_at": "2025-11-14T06:20:14.407052+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.07,
+    "pnl_pct": 2.14
+  },
+  {
+    "pos_id": "POS-ae1ba4368e",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.50393066,
+    "entry_price": 99.22,
+    "opened_at": "2025-11-14T06:19:51.994558+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 103.07,
+    "exit_at": "2025-11-14T06:20:58.905420+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.94,
+    "pnl_pct": 3.88
+  },
+  {
+    "pos_id": "POS-77a61b9a51",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.49096622,
+    "entry_price": 101.84,
+    "opened_at": "2025-11-14T06:21:14.113331+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 96.05,
+    "exit_at": "2025-11-14T06:21:35.928445+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -2.84,
+    "pnl_pct": -5.69
+  },
+  {
+    "pos_id": "POS-6cbd852465",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.51636889,
+    "entry_price": 96.83,
+    "opened_at": "2025-11-14T06:21:34.025468+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 98.43,
+    "exit_at": "2025-11-14T06:23:00.430983+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 0.83,
+    "pnl_pct": 1.65
+  },
+  {
+    "pos_id": "POS-6899d7cfb3",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.47655356,
+    "entry_price": 104.92,
+    "opened_at": "2025-11-14T06:23:23.461675+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 107.95,
+    "exit_at": "2025-11-14T06:23:25.331145+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.44,
+    "pnl_pct": 2.89
+  },
+  {
+    "pos_id": "POS-8589fc7c64",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.50535678,
+    "entry_price": 98.94,
+    "opened_at": "2025-11-14T06:23:21.401544+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 97.8,
+    "exit_at": "2025-11-14T06:23:45.225767+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.58,
+    "pnl_pct": -1.15
+  },
+  {
+    "pos_id": "POS-208e58c7a6",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.46816479,
+    "entry_price": 106.8,
+    "opened_at": "2025-11-14T06:21:53.791336+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 109.58,
+    "exit_at": "2025-11-14T06:24:09.904949+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.3,
+    "pnl_pct": 2.6
+  },
+  {
+    "pos_id": "POS-a7eb03fe2d",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.53533191,
+    "entry_price": 93.4,
+    "opened_at": "2025-11-14T06:24:07.662307+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 92.4,
+    "exit_at": "2025-11-14T06:24:12.043430+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.54,
+    "pnl_pct": -1.07
+  },
+  {
+    "pos_id": "POS-4c2ab6fec6",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.54662731,
+    "entry_price": 91.47,
+    "opened_at": "2025-11-14T06:24:31.786963+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 93.24,
+    "exit_at": "2025-11-14T06:24:37.351419+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 0.97,
+    "pnl_pct": 1.94
+  },
+  {
+    "pos_id": "POS-1353cdbf5f",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.46087197,
+    "entry_price": 108.49,
+    "opened_at": "2025-11-14T06:24:34.549227+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 115.91,
+    "exit_at": "2025-11-14T06:25:01.304926+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 3.42,
+    "pnl_pct": 6.84
+  },
+  {
+    "pos_id": "POS-45727aabd2",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.44212574,
+    "entry_price": 113.09,
+    "opened_at": "2025-11-14T06:25:19.202245+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 114.96,
+    "exit_at": "2025-11-14T06:25:21.150702+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 0.83,
+    "pnl_pct": 1.65
+  },
+  {
+    "pos_id": "POS-1b07a94043",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.55078211,
+    "entry_price": 90.78,
+    "opened_at": "2025-11-14T06:24:59.218514+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 86.89,
+    "exit_at": "2025-11-14T06:25:48.198269+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -2.14,
+    "pnl_pct": -4.29
+  },
+  {
+    "pos_id": "POS-199a267b5e",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.55822262,
+    "entry_price": 89.57,
+    "opened_at": "2025-11-14T06:25:41.857222+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 86.89,
+    "exit_at": "2025-11-14T06:25:52.507136+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -1.5,
+    "pnl_pct": -2.99
+  },
+  {
+    "pos_id": "POS-8e5809c14e",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.45302165,
+    "entry_price": 110.37,
+    "opened_at": "2025-11-14T06:25:45.434363+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 108.99,
+    "exit_at": "2025-11-14T06:25:54.828280+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.63,
+    "pnl_pct": -1.25
+  },
+  {
+    "pos_id": "POS-69e1a27bcb",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.46082949,
+    "entry_price": 108.5,
+    "opened_at": "2025-11-14T06:26:14.067948+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 107.11,
+    "exit_at": "2025-11-14T06:26:36.820685+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.64,
+    "pnl_pct": -1.28
+  },
+  {
+    "pos_id": "POS-47f188ff3f",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.5800464,
+    "entry_price": 86.2,
+    "opened_at": "2025-11-14T06:26:10.697148+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 83.01,
+    "exit_at": "2025-11-14T06:27:23.074890+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -1.85,
+    "pnl_pct": -3.7
+  },
+  {
+    "pos_id": "POS-44a45945e3",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.59066745,
+    "entry_price": 84.65,
+    "opened_at": "2025-11-14T06:27:17.823243+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 83.01,
+    "exit_at": "2025-11-14T06:27:26.446727+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.97,
+    "pnl_pct": -1.94
+  },
+  {
+    "pos_id": "POS-a37b5a5dc2",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.49657364,
+    "entry_price": 100.69,
+    "opened_at": "2025-11-14T06:27:20.323013+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 102.42,
+    "exit_at": "2025-11-14T06:27:49.978625+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 0.86,
+    "pnl_pct": 1.72
+  },
+  {
+    "pos_id": "POS-aae56341d1",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.6164468,
+    "entry_price": 81.11,
+    "opened_at": "2025-11-14T06:27:48.259793+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 83.13,
+    "exit_at": "2025-11-14T06:28:08.256239+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.25,
+    "pnl_pct": 2.49
+  },
+  {
+    "pos_id": "POS-c45351f5ee",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.47952431,
+    "entry_price": 104.27,
+    "opened_at": "2025-11-14T06:28:26.499289+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 101.56,
+    "exit_at": "2025-11-14T06:28:50.539796+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -1.3,
+    "pnl_pct": -2.6
+  },
+  {
+    "pos_id": "POS-d7e05ff2d5",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.48928467,
+    "entry_price": 102.19,
+    "opened_at": "2025-11-14T06:28:48.534637+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 100.0,
+    "exit_at": "2025-11-14T06:29:10.572693+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -1.07,
+    "pnl_pct": -2.14
+  },
+  {
+    "pos_id": "POS-fcf333a18e",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.58486373,
+    "entry_price": 85.49,
+    "opened_at": "2025-11-14T06:28:46.002884+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 89.08,
+    "exit_at": "2025-11-14T06:29:50.796215+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 2.1,
+    "pnl_pct": 4.2
+  },
+  {
+    "pos_id": "POS-7742f5226f",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.49776008,
+    "entry_price": 100.45,
+    "opened_at": "2025-11-14T06:29:48.565659+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 102.37,
+    "exit_at": "2025-11-14T06:30:13.076168+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 0.96,
+    "pnl_pct": 1.91
+  },
+  {
+    "pos_id": "POS-a73a32960d",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.51161363,
+    "entry_price": 97.73,
+    "opened_at": "2025-11-14T06:31:32.252505+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 96.35,
+    "exit_at": "2025-11-14T06:31:34.872896+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.71,
+    "pnl_pct": -1.41
+  },
+  {
+    "pos_id": "POS-ffef244f7f",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.47397858,
+    "entry_price": 105.49,
+    "opened_at": "2025-11-14T06:31:09.895788+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 99.8,
+    "exit_at": "2025-11-14T06:32:49.450639+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -2.7,
+    "pnl_pct": -5.39
+  },
+  {
+    "pos_id": "POS-2e8dc943c9",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.47778309,
+    "entry_price": 104.65,
+    "opened_at": "2025-11-14T06:31:54.771911+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 99.8,
+    "exit_at": "2025-11-14T06:32:50.944198+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -2.32,
+    "pnl_pct": -4.63
+  },
+  {
+    "pos_id": "POS-f46461af66",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.50658561,
+    "entry_price": 98.7,
+    "opened_at": "2025-11-14T06:33:29.414271+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 103.19,
+    "exit_at": "2025-11-14T06:33:54.055458+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 2.27,
+    "pnl_pct": 4.55
+  },
+  {
+    "pos_id": "POS-7f30b180fb",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.49333991,
+    "entry_price": 101.35,
+    "opened_at": "2025-11-14T06:34:31.208679+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 98.02,
+    "exit_at": "2025-11-14T06:35:02.096276+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -1.64,
+    "pnl_pct": -3.29
+  },
+  {
+    "pos_id": "POS-0db36d1642",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.51366345,
+    "entry_price": 97.34,
+    "opened_at": "2025-11-14T06:34:57.037483+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 89.32,
+    "exit_at": "2025-11-14T06:35:30.804767+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -4.12,
+    "pnl_pct": -8.24
+  },
+  {
+    "pos_id": "POS-5ebdc430f1",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.55444666,
+    "entry_price": 90.18,
+    "opened_at": "2025-11-14T06:35:25.699694+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 92.5,
+    "exit_at": "2025-11-14T06:35:53.440339+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.29,
+    "pnl_pct": 2.57
+  },
+  {
+    "pos_id": "POS-60ed1bbc73",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.45653762,
+    "entry_price": 109.52,
+    "opened_at": "2025-11-14T06:36:27.686469+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 114.45,
+    "exit_at": "2025-11-14T06:36:54.006094+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 2.25,
+    "pnl_pct": 4.5
+  },
+  {
+    "pos_id": "POS-4f76dd5dbe",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.5193726,
+    "entry_price": 96.27,
+    "opened_at": "2025-11-14T06:37:43.450746+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 98.62,
+    "exit_at": "2025-11-14T06:38:18.484412+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.22,
+    "pnl_pct": 2.44
+  },
+  {
+    "pos_id": "POS-ab2f49564c",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.51271534,
+    "entry_price": 97.52,
+    "opened_at": "2025-11-14T06:37:15.357427+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 96.19,
+    "exit_at": "2025-11-14T06:39:00.562730+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.68,
+    "pnl_pct": -1.36
+  },
+  {
+    "pos_id": "POS-f7ff246882",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.50937245,
+    "entry_price": 98.16,
+    "opened_at": "2025-11-14T06:38:51.055469+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 96.19,
+    "exit_at": "2025-11-14T06:39:02.520659+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -1.0,
+    "pnl_pct": -2.01
+  },
+  {
+    "pos_id": "POS-abb503e841",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.42062758,
+    "entry_price": 118.87,
+    "opened_at": "2025-11-14T06:39:28.957942+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 121.8,
+    "exit_at": "2025-11-14T06:39:44.103777+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.23,
+    "pnl_pct": 2.46
+  },
+  {
+    "pos_id": "POS-52bff4022d",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.40676863,
+    "entry_price": 122.92,
+    "opened_at": "2025-11-14T06:38:45.356431+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 120.19,
+    "exit_at": "2025-11-14T06:40:13.270735+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -1.11,
+    "pnl_pct": -2.22
+  },
+  {
+    "pos_id": "POS-7349a56065",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.5433011,
+    "entry_price": 92.03,
+    "opened_at": "2025-11-14T06:39:35.483296+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 87.23,
+    "exit_at": "2025-11-14T06:40:58.859220+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -2.61,
+    "pnl_pct": -5.22
+  },
+  {
+    "pos_id": "POS-52943d7e4b",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.56344377,
+    "entry_price": 88.74,
+    "opened_at": "2025-11-14T06:40:48.663477+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 87.23,
+    "exit_at": "2025-11-14T06:41:01.297094+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.85,
+    "pnl_pct": -1.7
+  },
+  {
+    "pos_id": "POS-d971703a21",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.41590418,
+    "entry_price": 120.22,
+    "opened_at": "2025-11-14T06:41:32.876159+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 123.2,
+    "exit_at": "2025-11-14T06:42:55.574004+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.24,
+    "pnl_pct": 2.48
+  },
+  {
+    "pos_id": "POS-fdecc79ba7",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.59453032,
+    "entry_price": 84.1,
+    "opened_at": "2025-11-14T06:41:38.494967+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 82.88,
+    "exit_at": "2025-11-14T06:42:57.529197+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.73,
+    "pnl_pct": -1.45
+  },
+  {
+    "pos_id": "POS-590a19b217",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.39881949,
+    "entry_price": 125.37,
+    "opened_at": "2025-11-14T06:43:39.192323+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 130.24,
+    "exit_at": "2025-11-14T06:44:21.320184+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.94,
+    "pnl_pct": 3.88
+  },
+  {
+    "pos_id": "POS-17de6c7ae1",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.57530779,
+    "entry_price": 86.91,
+    "opened_at": "2025-11-14T06:44:14.138200+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 85.47,
+    "exit_at": "2025-11-14T06:44:23.538547+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.83,
+    "pnl_pct": -1.66
+  },
+  {
+    "pos_id": "POS-472ecd8b34",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.5911563,
+    "entry_price": 84.58,
+    "opened_at": "2025-11-14T06:44:43.606747+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 87.06,
+    "exit_at": "2025-11-14T06:45:14.312842+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.47,
+    "pnl_pct": 2.93
+  },
+  {
+    "pos_id": "POS-9ea6c642de",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.40933279,
+    "entry_price": 122.15,
+    "opened_at": "2025-11-14T06:45:07.231567+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 124.05,
+    "exit_at": "2025-11-14T06:46:16.494505+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 0.78,
+    "pnl_pct": 1.56
+  },
+  {
+    "pos_id": "POS-877fcd602e",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.59737157,
+    "entry_price": 83.7,
+    "opened_at": "2025-11-14T06:45:33.971072+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 80.25,
+    "exit_at": "2025-11-14T06:46:42.582172+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -2.06,
+    "pnl_pct": -4.12
+  },
+  {
+    "pos_id": "POS-ac1b48ace5",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.62751004,
+    "entry_price": 79.68,
+    "opened_at": "2025-11-14T06:46:38.080413+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 76.46,
+    "exit_at": "2025-11-14T06:47:09.183256+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -2.02,
+    "pnl_pct": -4.04
+  },
+  {
+    "pos_id": "POS-fd701641fd",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.64951936,
+    "entry_price": 76.98,
+    "opened_at": "2025-11-14T06:47:03.832301+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 83.21,
+    "exit_at": "2025-11-14T06:47:31.715896+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 4.05,
+    "pnl_pct": 8.09
+  },
+  {
+    "pos_id": "POS-6a502f7abf",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.60790274,
+    "entry_price": 82.25,
+    "opened_at": "2025-11-14T06:48:17.332919+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 80.94,
+    "exit_at": "2025-11-14T06:48:41.084895+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.8,
+    "pnl_pct": -1.59
+  },
+  {
+    "pos_id": "POS-1f21f500e7",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.39717213,
+    "entry_price": 125.89,
+    "opened_at": "2025-11-14T06:47:51.659031+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 128.79,
+    "exit_at": "2025-11-14T06:52:36.311657+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.15,
+    "pnl_pct": 2.3
+  },
+  {
+    "pos_id": "POS-862ee754e0",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.61781787,
+    "entry_price": 80.93,
+    "opened_at": "2025-11-14T06:49:04.433951+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 82.26,
+    "exit_at": "2025-11-14T06:52:38.279967+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 0.82,
+    "pnl_pct": 1.64
+  },
+  {
+    "pos_id": "POS-40634aeb6b",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.60364602,
+    "entry_price": 82.83,
+    "opened_at": "2025-11-14T06:53:17.419039+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 86.61,
+    "exit_at": "2025-11-14T06:53:49.683720+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 2.28,
+    "pnl_pct": 4.56
+  },
+  {
+    "pos_id": "POS-95ec0a317c",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.36461752,
+    "entry_price": 137.13,
+    "opened_at": "2025-11-14T06:53:41.732730+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 135.18,
+    "exit_at": "2025-11-14T06:53:51.485992+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.71,
+    "pnl_pct": -1.42
+  },
+  {
+    "pos_id": "POS-162ffa5918",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.38103948,
+    "entry_price": 131.22,
+    "opened_at": "2025-11-14T06:54:08.628493+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 124.82,
+    "exit_at": "2025-11-14T06:54:44.879288+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -2.44,
+    "pnl_pct": -4.88
+  },
+  {
+    "pos_id": "POS-8193e7d352",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.39588282,
+    "entry_price": 126.3,
+    "opened_at": "2025-11-14T06:54:36.811970+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 124.82,
+    "exit_at": "2025-11-14T06:54:46.651397+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.59,
+    "pnl_pct": -1.17
+  },
+  {
+    "pos_id": "POS-0fbb9f2621",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.5502366,
+    "entry_price": 90.87,
+    "opened_at": "2025-11-14T06:55:06.811127+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 85.62,
+    "exit_at": "2025-11-14T06:55:50.900262+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -2.89,
+    "pnl_pct": -5.78
+  },
+  {
+    "pos_id": "POS-41cd8c16b3",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.58309038,
+    "entry_price": 85.75,
+    "opened_at": "2025-11-14T06:55:44.288455+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 87.47,
+    "exit_at": "2025-11-14T06:56:26.297295+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.0,
+    "pnl_pct": 2.01
+  },
+  {
+    "pos_id": "POS-570e1da78b",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.41600799,
+    "entry_price": 120.19,
+    "opened_at": "2025-11-14T06:56:52.033508+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 122.41,
+    "exit_at": "2025-11-14T06:59:05.132212+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 0.92,
+    "pnl_pct": 1.85
+  },
+  {
+    "pos_id": "POS-eee3287166",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.41240515,
+    "entry_price": 121.24,
+    "opened_at": "2025-11-14T06:56:18.070870+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 124.14,
+    "exit_at": "2025-11-14T06:59:35.391907+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.2,
+    "pnl_pct": 2.39
+  },
+  {
+    "pos_id": "POS-6b9e3a2eb7",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.56818182,
+    "entry_price": 88.0,
+    "opened_at": "2025-11-14T06:59:30.189212+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 92.11,
+    "exit_at": "2025-11-14T07:00:09.258611+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 2.34,
+    "pnl_pct": 4.67
+  },
+  {
+    "pos_id": "POS-93cd3cd486",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.41428453,
+    "entry_price": 120.69,
+    "opened_at": "2025-11-14T07:00:01.265993+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 118.73,
+    "exit_at": "2025-11-14T07:02:10.156527+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.81,
+    "pnl_pct": -1.62
+  },
+  {
+    "pos_id": "POS-02cb9847c1",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.56747248,
+    "entry_price": 88.11,
+    "opened_at": "2025-11-14T07:00:35.856173+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 84.86,
+    "exit_at": "2025-11-14T07:03:57.851379+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -1.84,
+    "pnl_pct": -3.69
+  },
+  {
+    "pos_id": "POS-bb05e31a4a",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.57162456,
+    "entry_price": 87.47,
+    "opened_at": "2025-11-14T07:02:38.778415+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 84.86,
+    "exit_at": "2025-11-14T07:03:59.666675+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -1.49,
+    "pnl_pct": -2.98
+  },
+  {
+    "pos_id": "POS-5894ae9b36",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.40769733,
+    "entry_price": 122.64,
+    "opened_at": "2025-11-14T07:05:17.534208+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 120.49,
+    "exit_at": "2025-11-14T07:05:54.649512+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.88,
+    "pnl_pct": -1.75
+  },
+  {
+    "pos_id": "POS-a0410d2c7f",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.4145937,
+    "entry_price": 120.6,
+    "opened_at": "2025-11-14T07:05:46.640262+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 115.3,
+    "exit_at": "2025-11-14T07:06:26.031034+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -2.2,
+    "pnl_pct": -4.39
+  },
+  {
+    "pos_id": "POS-d531413ae6",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.43200276,
+    "entry_price": 115.74,
+    "opened_at": "2025-11-14T07:06:18.404972+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 113.51,
+    "exit_at": "2025-11-14T07:07:06.576188+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.96,
+    "pnl_pct": -1.93
+  },
+  {
+    "pos_id": "POS-52985e36f1",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.44646843,
+    "entry_price": 111.99,
+    "opened_at": "2025-11-14T07:06:51.372722+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 115.05,
+    "exit_at": "2025-11-14T07:07:35.821303+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.37,
+    "pnl_pct": 2.73
+  },
+  {
+    "pos_id": "POS-4d82717de4",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.53470217,
+    "entry_price": 93.51,
+    "opened_at": "2025-11-14T07:06:58.002186+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 98.7,
+    "exit_at": "2025-11-14T07:08:10.021446+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 2.78,
+    "pnl_pct": 5.55
+  },
+  {
+    "pos_id": "POS-23af4d5966",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.44855118,
+    "entry_price": 111.47,
+    "opened_at": "2025-11-14T07:08:03.028803+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 115.67,
+    "exit_at": "2025-11-14T07:08:40.610505+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.88,
+    "pnl_pct": 3.77
+  },
+  {
+    "pos_id": "POS-b674026ddd",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.53310587,
+    "entry_price": 93.79,
+    "opened_at": "2025-11-14T07:08:34.981314+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 95.83,
+    "exit_at": "2025-11-14T07:09:14.300986+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.09,
+    "pnl_pct": 2.18
+  },
+  {
+    "pos_id": "POS-65c349e35b",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.43725404,
+    "entry_price": 114.35,
+    "opened_at": "2025-11-14T07:09:04.605528+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 113.08,
+    "exit_at": "2025-11-14T07:10:13.287246+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.56,
+    "pnl_pct": -1.11
+  },
+  {
+    "pos_id": "POS-0992424d6e",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.43683383,
+    "entry_price": 114.46,
+    "opened_at": "2025-11-14T07:09:39.609818+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 113.08,
+    "exit_at": "2025-11-14T07:10:14.905315+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.6,
+    "pnl_pct": -1.21
+  },
+  {
+    "pos_id": "POS-dd10d60900",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.4599816,
+    "entry_price": 108.7,
+    "opened_at": "2025-11-14T07:10:33.155166+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 107.05,
+    "exit_at": "2025-11-14T07:11:17.519356+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.76,
+    "pnl_pct": -1.52
+  },
+  {
+    "pos_id": "POS-8805e0eb9d",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.46446818,
+    "entry_price": 107.65,
+    "opened_at": "2025-11-14T07:11:04.581473+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 106.2,
+    "exit_at": "2025-11-14T07:11:40.804813+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.67,
+    "pnl_pct": -1.35
+  },
+  {
+    "pos_id": "POS-5e97c707e4",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.52803886,
+    "entry_price": 94.69,
+    "opened_at": "2025-11-14T07:11:09.714860+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 97.94,
+    "exit_at": "2025-11-14T07:12:11.102851+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.72,
+    "pnl_pct": 3.43
+  },
+  {
+    "pos_id": "POS-d28e063fd5",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.486618,
+    "entry_price": 102.75,
+    "opened_at": "2025-11-14T07:12:03.895978+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 101.37,
+    "exit_at": "2025-11-14T07:12:48.323461+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.67,
+    "pnl_pct": -1.34
+  },
+  {
+    "pos_id": "POS-e52e5b1299",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.48799532,
+    "entry_price": 102.46,
+    "opened_at": "2025-11-14T07:12:39.755257+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 101.37,
+    "exit_at": "2025-11-14T07:12:50.517077+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.53,
+    "pnl_pct": -1.06
+  },
+  {
+    "pos_id": "POS-f499560354",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.51636889,
+    "entry_price": 96.83,
+    "opened_at": "2025-11-14T09:16:13.688354+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 98.9,
+    "exit_at": "2025-11-14T09:16:19.228622+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.07,
+    "pnl_pct": 2.14
+  },
+  {
+    "pos_id": "POS-de443a8877",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.50393066,
+    "entry_price": 99.22,
+    "opened_at": "2025-11-14T09:15:40.904127+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 103.07,
+    "exit_at": "2025-11-14T09:17:23.809832+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.94,
+    "pnl_pct": 3.88
+  },
+  {
+    "pos_id": "POS-63d2e30fe0",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.49096622,
+    "entry_price": 101.84,
+    "opened_at": "2025-11-14T09:17:50.467142+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 96.05,
+    "exit_at": "2025-11-14T09:18:39.830880+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -2.84,
+    "pnl_pct": -5.69
+  },
+  {
+    "pos_id": "POS-8ff2d4bd77",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.51636889,
+    "entry_price": 96.83,
+    "opened_at": "2025-11-14T09:18:28.414404+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 98.43,
+    "exit_at": "2025-11-14T09:20:51.721283+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 0.83,
+    "pnl_pct": 1.65
+  },
+  {
+    "pos_id": "POS-0bf06151e6",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.47655356,
+    "entry_price": 104.92,
+    "opened_at": "2025-11-14T09:21:34.730015+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 107.95,
+    "exit_at": "2025-11-14T09:21:42.257096+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.44,
+    "pnl_pct": 2.89
+  },
+  {
+    "pos_id": "POS-b7b5d11bac",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.50535678,
+    "entry_price": 98.94,
+    "opened_at": "2025-11-14T09:21:25.495192+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 97.8,
+    "exit_at": "2025-11-14T09:22:12.815869+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.58,
+    "pnl_pct": -1.15
+  },
+  {
+    "pos_id": "POS-3423b766d9",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.46816479,
+    "entry_price": 106.8,
+    "opened_at": "2025-11-14T09:19:08.012239+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 109.58,
+    "exit_at": "2025-11-14T09:22:55.764228+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.3,
+    "pnl_pct": 2.6
+  },
+  {
+    "pos_id": "POS-54bf82de84",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.53533191,
+    "entry_price": 93.4,
+    "opened_at": "2025-11-14T09:22:47.324928+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 92.4,
+    "exit_at": "2025-11-14T09:22:57.776064+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.54,
+    "pnl_pct": -1.07
+  },
+  {
+    "pos_id": "POS-a7e4ea201e",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.54662731,
+    "entry_price": 91.47,
+    "opened_at": "2025-11-14T09:23:24.383454+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 93.24,
+    "exit_at": "2025-11-14T09:23:38.679515+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 0.97,
+    "pnl_pct": 1.94
+  },
+  {
+    "pos_id": "POS-3f96f377f9",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.46087197,
+    "entry_price": 108.49,
+    "opened_at": "2025-11-14T09:23:32.716236+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 115.91,
+    "exit_at": "2025-11-14T09:24:13.210760+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 3.42,
+    "pnl_pct": 6.84
+  },
+  {
+    "pos_id": "POS-bd3438e7c0",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.44212574,
+    "entry_price": 113.09,
+    "opened_at": "2025-11-14T09:24:43.337006+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 114.96,
+    "exit_at": "2025-11-14T09:24:58.592311+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 0.83,
+    "pnl_pct": 1.65
+  },
+  {
+    "pos_id": "POS-4efd18b4f8",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.55078211,
+    "entry_price": 90.78,
+    "opened_at": "2025-11-14T09:24:04.948756+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 86.89,
+    "exit_at": "2025-11-14T09:26:18.595383+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -2.14,
+    "pnl_pct": -4.29
+  },
+  {
+    "pos_id": "POS-3eb2592d41",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.55822262,
+    "entry_price": 89.57,
+    "opened_at": "2025-11-14T09:26:08.877355+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 86.89,
+    "exit_at": "2025-11-14T09:26:19.999778+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -1.5,
+    "pnl_pct": -2.99
+  },
+  {
+    "pos_id": "POS-ae03a48aa9",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.45302165,
+    "entry_price": 110.37,
+    "opened_at": "2025-11-14T09:26:13.157836+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 108.99,
+    "exit_at": "2025-11-14T09:26:21.390365+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.63,
+    "pnl_pct": -1.25
+  },
+  {
+    "pos_id": "POS-9edfd7089b",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.46082949,
+    "entry_price": 108.5,
+    "opened_at": "2025-11-14T09:26:42.208758+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 107.11,
+    "exit_at": "2025-11-14T09:27:06.773635+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.64,
+    "pnl_pct": -1.28
+  },
+  {
+    "pos_id": "POS-40b1f317a1",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.5800464,
+    "entry_price": 86.2,
+    "opened_at": "2025-11-14T09:26:37.638391+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 83.01,
+    "exit_at": "2025-11-14T09:27:54.135828+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -1.85,
+    "pnl_pct": -3.7
+  },
+  {
+    "pos_id": "POS-3ce99c984f",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.59066745,
+    "entry_price": 84.65,
+    "opened_at": "2025-11-14T09:27:44.216885+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 83.01,
+    "exit_at": "2025-11-14T09:27:55.462165+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.97,
+    "pnl_pct": -1.94
+  },
+  {
+    "pos_id": "POS-0b1ac20e7f",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.49657364,
+    "entry_price": 100.69,
+    "opened_at": "2025-11-14T09:27:48.481953+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 102.42,
+    "exit_at": "2025-11-14T09:28:20.358292+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 0.86,
+    "pnl_pct": 1.72
+  },
+  {
+    "pos_id": "POS-2f4f817f05",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.6164468,
+    "entry_price": 81.11,
+    "opened_at": "2025-11-14T09:28:14.125257+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 83.13,
+    "exit_at": "2025-11-14T09:28:41.908317+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 1.25,
+    "pnl_pct": 2.49
+  },
+  {
+    "pos_id": "POS-307ac8aeac",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.47952431,
+    "entry_price": 104.27,
+    "opened_at": "2025-11-14T09:29:03.027467+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 101.56,
+    "exit_at": "2025-11-14T09:29:36.558129+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -1.3,
+    "pnl_pct": -2.6
+  },
+  {
+    "pos_id": "POS-d5c1fd5491",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.48928467,
+    "entry_price": 102.19,
+    "opened_at": "2025-11-14T09:29:31.159720+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 100.0,
+    "exit_at": "2025-11-14T09:29:56.379230+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -1.07,
+    "pnl_pct": -2.14
+  },
+  {
+    "pos_id": "POS-682e3b05b2",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.58486373,
+    "entry_price": 85.49,
+    "opened_at": "2025-11-14T09:29:26.560081+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 89.08,
+    "exit_at": "2025-11-14T09:30:42.141217+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 2.1,
+    "pnl_pct": 4.2
+  },
+  {
+    "pos_id": "POS-26bfbd64fa",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.49776008,
+    "entry_price": 100.45,
+    "opened_at": "2025-11-14T09:30:37.028465+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 102.37,
+    "exit_at": "2025-11-14T09:31:12.583151+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 0.96,
+    "pnl_pct": 1.91
+  },
+  {
+    "pos_id": "POS-f78f66d8be",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.51161363,
+    "entry_price": 97.73,
+    "opened_at": "2025-11-14T09:32:49.717450+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 96.35,
+    "exit_at": "2025-11-14T09:32:56.551678+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.71,
+    "pnl_pct": -1.41
+  },
+  {
+    "pos_id": "POS-ba2347c202",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.47397858,
+    "entry_price": 105.49,
+    "opened_at": "2025-11-14T09:32:22.533111+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 103.62,
+    "exit_at": "2025-11-14T09:34:23.026834+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.89,
+    "pnl_pct": -1.77
+  },
+  {
+    "pos_id": "POS-1541f2829e",
+    "type": "crypto_spot",
+    "ticker": "ETH-USD",
+    "option": "ETH-USD",
+    "qty": 0.47778309,
+    "entry_price": 104.65,
+    "opened_at": "2025-11-14T09:33:19.036207+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 103.36,
+    "exit_at": "2025-11-14T09:35:06.694450+00:00",
+    "exit_reason": "SL",
+    "pnl_abs": -0.62,
+    "pnl_pct": -1.23
+  },
+  {
+    "pos_id": "POS-31314fc7f3",
+    "type": "crypto_spot",
+    "ticker": "BTC-USD",
+    "option": "BTC-USD",
+    "qty": 0.50200803,
+    "entry_price": 99.6,
+    "opened_at": "2025-11-14T09:34:49.798585+00:00",
+    "status": "CLOSED",
+    "exit_plan": {
+      "tp_pct": 0.015,
+      "sl_pct": 0.01,
+      "max_hours": 24
+    },
+    "score": null,
+    "confidence": null,
+    "metadata": {
+      "route": "coinbase"
+    },
+    "exit_price": 101.24,
+    "exit_at": "2025-11-14T09:35:53.146193+00:00",
+    "exit_reason": "TP",
+    "pnl_abs": 0.82,
+    "pnl_pct": 1.65
+  }
+]

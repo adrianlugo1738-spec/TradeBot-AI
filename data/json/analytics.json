@@ -1,0 +1,10 @@
+{
+  "win_rate": 46.62,
+  "avg_win": 110.34,
+  "avg_loss": 58.92,
+  "expectancy": 19.98,
+  "equity": 99951.52,
+  "cash": 99951.52,
+  "peak_equity": 100000.0,
+  "drawdown_pct": 0.05
+}
